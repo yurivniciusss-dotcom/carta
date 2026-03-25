@@ -1,0 +1,96 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.envelop {
+  width: 300px;
+  height: 200px;
+  position: relative;
+}
+
+.envelop__front-paper {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #ba9872;
+  border: 5px solid #967b5c;
+  clip-path: polygon(100% 0%, 50% 70%, 0% 0%, 0% 100%, 100% 100%);
+  z-index: 3;
+}
+
+.envelop__back-paper {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #967b5c;
+  clip-path: polygon(0% 0%, 100% 0%, 90% 100%, 0% 90%);
+}
+
+.envelop__up-paper {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #967b5c;
+  clip-path: polygon(0% 0%, 100% 0%, 50% 81%);
+  z-index: 4;
+}
+
+.envelop__sticker {
+  position: absolute;
+  top: 35%;
+  left: 40%;
+  width: 20%;
+  height: 20%;
+  background: white;
+  border: 3px solid #ccc;
+  background-image: url("https://www.freepnglogos.com/uploads/heart-png/emoji-heart-33.png");
+  background-size: cover;
+  z-index: 5;
+  cursor: pointer;
+}
+
+.envelop__content {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.love-notes {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.note {
+  position: absolute;
+  width: 90%;
+  height: 30%;
+  background: #f9f9f9;
+  left: 5%;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.note:nth-child(1) { bottom: 60%; }
+.note:nth-child(2) { bottom: 35%; }
+.note:nth-child(3) { bottom: 10%; }
+
+.note:hover {
+  height: 50%;
+}
+
+.note__text {
+  padding: 10px;
+  font-family: "Sofia";
+  text-align: center;
+}
